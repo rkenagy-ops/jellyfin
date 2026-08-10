@@ -237,6 +237,7 @@
  - [elio42](https://github.com/elio42)
  - [rwebster85](https://github.com/rwebster85)
  - [Florin-Popescu](https://github.com/Florin-Popescu)
+ - [Starkiller21321](https://github.com/Starkiller21321)
 
 # Emby Contributors
 
